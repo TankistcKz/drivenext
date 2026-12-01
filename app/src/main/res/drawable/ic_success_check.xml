@@ -1,29 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
-<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
-    <item>
-        <shape android:shape="oval">
-            <solid android:color="@color/forgot_password" />
-            <size
-                android:width="80dp"
-                android:height="80dp" />
-        </shape>
-    </item>
-    <item
-        android:width="32dp"
-        android:height="32dp"
-        android:gravity="center">
-        <vector
-            android:width="32dp"
-            android:height="32dp"
-            android:viewportWidth="96"
-            android:viewportHeight="96">
-            <path
-                android:fillColor="#00000000"
-                android:pathData="M32,47.667L42.667,58.333L64,37"
-                android:strokeWidth="4"
-                android:strokeColor="@color/white"
-                android:strokeLineCap="round"
-                android:strokeLineJoin="round" />
-        </vector>
-    </item>
-</layer-list>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+    <path
+        android:fillColor="@color/login_primary"
+        android:pathData="M48,88C70.092,88 88,70.092 88,48C88,25.908 70.092,8 48,8C25.908,8 8,25.908 8,48C8,70.092 25.908,88 48,88Z"
+        android:strokeWidth="2"
+        android:strokeColor="@color/login_primary"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M32,47.6667L42.6667,58.3333L64,37"
+        android:strokeWidth="4"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

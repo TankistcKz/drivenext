@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="booking_title">Бронирование</string>
+    <string name="booking_back">Назад</string>
+    <string name="booking_car_image">Изображение автомобиля</string>
+
+    <string name="booking_address_label">Адрес нахождения</string>
+    <string name="booking_start_label">Начало аренды</string>
+    <string name="booking_end_label">Конец аренды</string>
+    <string name="booking_driver_label">ФИО водителя</string>
+    <string name="booking_license_label">Номер ВУ</string>
+    <string name="booking_status_label">Статус аренды</string>
+
+    <string name="booking_rental_row">Аренда x%1$d дн.:</string>
+    <string name="booking_insurance_row">Страховка x%1$d дн.:</string>
+    <string name="booking_total">Общая сумма</string>
+
+    <string name="booking_cancel">Отменить бронирование</string>
+    <string name="booking_cancel_error">Не удалось отменить бронирование. Попробуйте снова.</string>
+    <string name="booking_home">Главная</string>
+    <string name="booking_bookmark">Закладки</string>
+    <string name="booking_settings">Настройки</string>
+</resources>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="car_details_back">Назад</string>
+    <string name="car_details_image">Изображение автомобиля</string>
+    <string name="car_gallery_close">Закрыть галерею</string>
+    <string name="car_gallery_counter">%1$d / %2$d</string>
+    <string name="car_details_add_to_wishlist">Добавить в желаемое</string>
+    <string name="car_details_remove_from_wishlist">Убрать из желаемого</string>
+
+    <string name="car_details_description">Описание</string>
+    <string name="car_details_specifications">Характеристики</string>
+    <string name="car_details_basics">Основное</string>
+    <string name="car_details_features">Особенности</string>
+
+    <string name="car_details_drive_type">Привод:</string>
+    <string name="car_details_transmission">Коробка передач:</string>
+    <string name="car_details_max_power">Максимальная мощность:</string>
+    <string name="car_details_acceleration">Разгон:</string>
+    <string name="car_details_charger">Зарядка:</string>
+    <string name="car_details_category">Категория:</string>
+
+    <string name="car_details_rating_reviews">Рейтинг и отзывы</string>
+    <string name="car_details_ratings_count">(%1$s оценок)</string>
+    <string name="car_details_see_all_reviews">Все отзывы</string>
+
+    <string name="car_details_host">Хозяин</string>
+    <string name="car_details_view_profile">Посмотреть профиль</string>
+    <string name="car_details_message">Написать хозяину</string>
+    <string name="car_details_call">Позвонить хозяину</string>
+    <string name="car_details_all_star_note">Хозяева уровня All-Star, как %1$s, — самые высоко оценённые и опытные на DriveNext.</string>
+    <string name="car_details_clean_note">%1$s прошёл обучение по усиленной уборке и дезинфекции</string>
+    <string name="car_details_learn_more">Подробнее</string>
+
+    <string name="car_details_extras">Дополнительные услуги</string>
+    <string name="car_details_see_all_extras">Все дополнительные услуги</string>
+
+    <string name="car_details_report">Пожаловаться на объявление</string>
+    <string name="car_details_cancellation">Политика отмены</string>
+    <string name="car_details_confirm">Подтвердить</string>
+    <string name="car_details_dot">•</string>
+
+    <string name="car_details_home">Главная</string>
+    <string name="car_details_bookmark">Закладки</string>
+    <string name="car_details_settings">Настройки</string>
+
+    <string name="car_details_confirm_toast">Заявка на бронирование отправлена</string>
+    <string name="car_details_contact_unavailable">Контакт хозяина не указан</string>
+</resources>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="checkout_title">Оформление</string>
+    <string name="checkout_back">Назад</string>
+    <string name="checkout_car_image">Изображение автомобиля</string>
+
+    <string name="checkout_rental_start">Начало аренды:</string>
+    <string name="checkout_rental_end">Конец аренды:</string>
+    <string name="checkout_address_label">Адрес нахождения</string>
+
+    <string name="checkout_rental_row">Аренда автомобиля x%1$d дн.:</string>
+    <string name="checkout_insurance_row">Страховка x%1$d дн.:</string>
+    <string name="checkout_booking_error">Не удалось оформить бронирование. Попробуйте снова.</string>
+
+    <string name="checkout_total">Итого</string>
+    <string name="checkout_deposit">Возвращаемый депозит</string>
+
+    <string name="checkout_continue">Продолжить</string>
+</resources>

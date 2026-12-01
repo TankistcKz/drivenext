@@ -77,6 +77,34 @@
             android:name=".SearchResultActivity"
             android:exported="false" />
 
+        <activity
+            android:name=".CarDetailsActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".CheckoutActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".SuccessfulActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".BookingsActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".BookingActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".FavouritesActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".CarGalleryActivity"
+            android:exported="false" />
+
     </application>
 
 </manifest>

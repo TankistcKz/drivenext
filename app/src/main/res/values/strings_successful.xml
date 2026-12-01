@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="successful_title">Успешно</string>
+    <string name="successful_message">Бронирование подтверждено</string>
+    <string name="successful_note">Детали поездки отправлены на вашу почту</string>
+    <string name="successful_confirm">Подтвердить</string>
+</resources>

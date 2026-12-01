@@ -31,8 +31,8 @@ class HomepageActivity : AppCompatActivity() {
         val rv = findViewById<RecyclerView>(R.id.rvAds)
         rv.layoutManager = LinearLayoutManager(this)
         adapter = CarAdapter(mutableListOf(),
-            onBook = { Toast.makeText(this, "Забронировать: ${it.model}", Toast.LENGTH_SHORT).show() },
-            onDetails = { Toast.makeText(this, "Детали: ${it.model}", Toast.LENGTH_SHORT).show() }
+            onBook = { openCheckout(it) },
+            onDetails = { openDetails(it) }
         )
         rv.adapter = adapter
 
@@ -48,11 +48,19 @@ class HomepageActivity : AppCompatActivity() {
         }
 
         findViewById<View>(R.id.tabBookmark).setOnClickListener {
-            Toast.makeText(this, "Закладки", Toast.LENGTH_SHORT).show()
+            startActivity(Intent(this, FavouritesActivity::class.java))
         }
         findViewById<View>(R.id.tabSettings).setOnClickListener {
             startActivity(Intent(this, SettingsActivity::class.java))
         }
+    }
+
+    private fun openDetails(car: Car) {
+        startActivity(CarDetailsActivity.createIntent(this, car))
+    }
+
+    private fun openCheckout(car: Car) {
+        startActivity(CheckoutActivity.createIntent(this, car))
     }
 
     private fun loadCars() {

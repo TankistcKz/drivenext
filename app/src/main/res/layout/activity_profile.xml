@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@color/white"
@@ -83,10 +84,12 @@
                 </FrameLayout>
 
                 <TextView
+                    android:id="@+id/tvProfileName"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="16dp"
-                    android:text="@string/profile_name"
+                    android:text="@string/common_empty"
+                    tools:text="Иван Иванов"
                     android:textColor="#000000"
                     android:textSize="20sp"
                     android:textStyle="bold" />
@@ -95,7 +98,8 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="4dp"
-                    android:text="@string/profile_joined"
+                    android:text="@string/common_empty"
+                    tools:text="Присоединился в июле 2024"
                     android:textColor="#1A1A1A"
                     android:textSize="14sp" />
             </LinearLayout>
@@ -122,10 +126,12 @@
                         android:textSize="14sp"
                         android:textStyle="bold" />
                     <TextView
+                        android:id="@+id/tvProfileEmail"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="4dp"
-                        android:text="@string/profile_email_value"
+                        android:text="@string/common_empty"
+                        tools:text="ivanov@mtuci.ru"
                         android:textColor="#404040"
                         android:textSize="12sp" />
                 </LinearLayout>
@@ -176,10 +182,12 @@
                         android:textSize="14sp"
                         android:textStyle="bold" />
                     <TextView
+                        android:id="@+id/tvProfileGender"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="4dp"
-                        android:text="@string/profile_gender_value"
+                        android:text="@string/common_empty"
+                        tools:text="Мужской"
                         android:textColor="#404040"
                         android:textSize="12sp" />
                 </LinearLayout>

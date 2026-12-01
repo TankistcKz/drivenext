@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@color/white"
@@ -74,18 +75,22 @@
                     android:orientation="vertical">
 
                     <TextView
+                        android:id="@+id/tvSettingsName"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="@string/settings_name"
+                        android:text="@string/common_empty"
+                        tools:text="Иван Иванов"
                         android:textColor="#29183B"
                         android:textSize="14sp"
                         android:textStyle="bold" />
 
                     <TextView
+                        android:id="@+id/tvSettingsEmail"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="2dp"
-                        android:text="@string/settings_email"
+                        android:text="@string/common_empty"
+                        tools:text="ivan@mtuci.ru"
                         android:textColor="#ADB5BD"
                         android:textSize="12sp" />
                 </LinearLayout>

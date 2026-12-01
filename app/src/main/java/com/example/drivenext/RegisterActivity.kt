@@ -7,6 +7,7 @@ import android.widget.EditText
 import android.widget.ImageButton
 import android.widget.Toast
 import androidx.appcompat.app.AppCompatActivity
+import com.example.drivenext.data.AppPreferences
 
 /**
  * Экран регистрации.
@@ -92,6 +93,7 @@ class RegisterActivity : AppCompatActivity() {
                 Toast.makeText(this, "Необходимо согласиться с условиями...", Toast.LENGTH_SHORT).show()
                 return@setOnClickListener
             }
+            AppPreferences(this).currentUserId = email
             startActivity(android.content.Intent(this, RegisterStep2Activity::class.java))
         }
     }

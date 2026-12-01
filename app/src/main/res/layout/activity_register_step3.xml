@@ -134,7 +134,7 @@
                 android:layout_height="match_parent"
                 android:layout_weight="1"
                 android:background="@android:color/transparent"
-                android:hint="DD/MM/YYYY"
+                android:hint="@string/date_hint"
                 android:inputType="date"
                 android:paddingEnd="16dp"
                 android:textColor="@color/black"

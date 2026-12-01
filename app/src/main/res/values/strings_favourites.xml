@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="favourites_title">Избранное</string>
+    <string name="favourites_empty">В избранном пока нет автомобилей</string>
+    <string name="favourites_error">Не удалось загрузить данные. Попробуйте снова.</string>
+    <string name="favourites_retry">Повторить</string>
+    <string name="favourites_home">Главная</string>
+    <string name="favourites_bookmark">Закладки</string>
+    <string name="favourites_settings">Настройки</string>
+</resources>

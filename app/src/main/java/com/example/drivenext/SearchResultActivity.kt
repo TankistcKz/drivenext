@@ -29,19 +29,29 @@ class SearchResultActivity : AppCompatActivity() {
         rv.layoutManager = LinearLayoutManager(this)
         rv.adapter = CarAdapter(
             cars,
-            onBook = { Toast.makeText(this, "Забронировать: ${it.model}", Toast.LENGTH_SHORT).show() },
-            onDetails = { Toast.makeText(this, "Детали: ${it.model}", Toast.LENGTH_SHORT).show() }
+            onBook = { openCheckout(it) },
+            onDetails = { openDetails(it) }
         )
 
         findViewById<View>(R.id.tabHome).setOnClickListener {
             startActivity(Intent(this, HomepageActivity::class.java))
             finish()
         }
-        findViewById<View>(R.id.tabBookmark).setOnClickListener { Toast.makeText(this, "Закладки", Toast.LENGTH_SHORT).show() }
+        findViewById<View>(R.id.tabBookmark).setOnClickListener {
+            startActivity(Intent(this, FavouritesActivity::class.java))
+        }
         findViewById<View>(R.id.tabSettings).setOnClickListener {
             startActivity(Intent(this, SettingsActivity::class.java))
             finish()
         }
+    }
+
+    private fun openDetails(car: Car) {
+        startActivity(CarDetailsActivity.createIntent(this, car))
+    }
+
+    private fun openCheckout(car: Car) {
+        startActivity(CheckoutActivity.createIntent(this, car))
     }
 
     class CarAdapter(

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bookings_title">Мои бронирования</string>
+    <string name="bookings_back">Назад</string>
+    <string name="bookings_empty">Нет бронирований</string>
+    <string name="bookings_error">Не удалось загрузить данные. Попробуйте снова.</string>
+    <string name="bookings_retry">Повторить</string>
+    <string name="bookings_home">Главная</string>
+    <string name="bookings_bookmark">Закладки</string>
+    <string name="bookings_settings">Настройки</string>
+</resources>

@@ -18,6 +18,7 @@ import androidx.credentials.exceptions.NoCredentialException
 import com.google.android.libraries.identity.googleid.GetGoogleIdOption
 import com.google.android.libraries.identity.googleid.GoogleIdTokenCredential
 import com.google.android.libraries.identity.googleid.GoogleIdTokenParsingException
+import com.example.drivenext.data.AppPreferences
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
@@ -83,6 +84,7 @@ class SignInActivity : AppCompatActivity() {
                 Toast.makeText(this, "Введите корректный адрес электронной почты.", Toast.LENGTH_SHORT).show()
                 return@setOnClickListener
             }
+            AppPreferences(this).currentUserId = email
             Toast.makeText(this, "Токен получен", Toast.LENGTH_SHORT).show()
             val intent = android.content.Intent(this, HomepageActivity::class.java).apply {
                 flags = android.content.Intent.FLAG_ACTIVITY_NEW_TASK or android.content.Intent.FLAG_ACTIVITY_CLEAR_TASK
@@ -137,6 +139,7 @@ class SignInActivity : AppCompatActivity() {
                 ) {
                     val googleCredential = GoogleIdTokenCredential.createFrom(credential.data)
                     val account = googleCredential.displayName ?: googleCredential.id
+                    AppPreferences(this@SignInActivity).currentUserId = googleCredential.id
                     Toast.makeText(
                         this@SignInActivity,
                         "Токен получен ($account)",

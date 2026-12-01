@@ -5,9 +5,11 @@ import android.net.Uri
 import android.os.Bundle
 import android.view.View
 import android.widget.ImageView
+import android.widget.TextView
 import android.widget.Toast
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.appcompat.app.AppCompatActivity
+import coil.load
 import com.example.drivenext.data.AppPreferences
 
 class ProfileActivity : AppCompatActivity() {
@@ -38,7 +40,6 @@ class ProfileActivity : AppCompatActivity() {
 
         imgAvatar = findViewById(R.id.imgAvatar)
         avatarPlaceholder = findViewById(R.id.imgAvatarPlaceholder)
-        showSavedAvatar()
 
         val openPicker = View.OnClickListener {
             pickAvatar.launch(arrayOf("image/*"))
@@ -62,7 +63,7 @@ class ProfileActivity : AppCompatActivity() {
             finish()
         }
         findViewById<View>(R.id.tabBookmark).setOnClickListener {
-            Toast.makeText(this, "Закладки", Toast.LENGTH_SHORT).show()
+            startActivity(Intent(this, FavouritesActivity::class.java))
         }
         findViewById<View>(R.id.tabSettings).setOnClickListener {
             startActivity(Intent(this, SettingsActivity::class.java))
@@ -70,9 +71,54 @@ class ProfileActivity : AppCompatActivity() {
         }
     }
 
-    private fun showSavedAvatar() {
-        val saved = preferences.avatarUri ?: return
-        applyAvatar(Uri.parse(saved))
+    override fun onResume() {
+        super.onResume()
+        loadProfile()
+    }
+
+    /** Локально выбранное фото имеет приоритет над аватаркой из Users. */
+    private fun loadProfile() {
+        val userId = preferences.currentUserId.orEmpty()
+        setText(R.id.tvProfileEmail, userId)
+
+        val localAvatar = preferences.avatarUri
+        if (localAvatar != null) applyAvatar(Uri.parse(localAvatar)) else showDefaultAvatar()
+
+        UserProfileRepository.loadProfile(
+            userId = userId,
+            onSuccess = { profile ->
+                setText(R.id.tvProfileName, profile.fullName)
+                setText(R.id.tvProfileGender, profile.gender)
+                if (localAvatar == null) {
+                    val url = profile.avatarUrl
+                    if (url.isNullOrBlank()) showDefaultAvatar() else showRemoteAvatar(url)
+                }
+            },
+            onError = {
+                if (localAvatar == null) showDefaultAvatar()
+            }
+        )
+    }
+
+    private fun setText(id: Int, value: String?) {
+        findViewById<TextView>(id).text =
+            value?.takeIf { it.isNotBlank() } ?: getString(R.string.common_empty)
+    }
+
+    private fun showDefaultAvatar() {
+        imgAvatar.setImageDrawable(null)
+        avatarPlaceholder.visibility = View.VISIBLE
+    }
+
+    private fun showRemoteAvatar(url: String) {
+        val default = R.drawable.ic_avatar_default
+        imgAvatar.load(url) {
+            placeholder(default)
+            error(default)
+            fallback(default)
+            crossfade(true)
+        }
+        avatarPlaceholder.visibility = View.GONE
     }
 
     private fun applyAvatar(uri: Uri) {

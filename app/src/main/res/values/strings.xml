@@ -2,6 +2,9 @@
     <string name="app_name">DriveNext</string>
     <string name="app_slogan">Поможем найти твою следующую поездку</string>
 
+    <string name="common_empty">—</string>
+    <string name="date_hint">DD/MM/YYYY</string>
+
     <!-- Onboarding -->
     <string name="onboarding_title_1">Аренда автомобилей</string>
     <string name="onboarding_description_1">Открой для себя удобный и доступный способ передвижения</string>
