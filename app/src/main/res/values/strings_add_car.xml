@@ -36,6 +36,7 @@
     <string name="add_car_photos_source_title">Добавить фотографию</string>
     <string name="add_car_photos_gallery">Галерея</string>
     <string name="add_car_photos_camera">Камера</string>
+    <string name="add_car_photos_upload_error">Ошибка загрузки</string>
 
     <string name="car_added_title">Ваш автомобиль добавлен</string>
     <string name="car_added_subtitle">Поздравляем! Ваш автомобиль одобрен</string>

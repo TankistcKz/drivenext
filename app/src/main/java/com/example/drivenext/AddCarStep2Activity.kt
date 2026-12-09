@@ -14,6 +14,7 @@ import android.widget.Spinner
 import android.widget.TextView
 import androidx.appcompat.app.AppCompatActivity
 import androidx.appcompat.widget.AppCompatButton
+import com.example.drivenext.util.getSerializableCompat
 
 /**
  * Добавление автомобиля, шаг 2 — информация об автомобиле.
@@ -28,9 +29,13 @@ class AddCarStep2Activity : AppCompatActivity() {
     private lateinit var spinnerTransmission: Spinner
     private lateinit var btnSubmit: AppCompatButton
 
+    private var draft: CarDraft = CarDraft()
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_add_car_step2)
+
+        draft = intent.getSerializableCompat<CarDraft>(EXTRA_DRAFT) ?: CarDraft()
 
         editYear = findViewById(R.id.editYear)
         editBrand = findViewById(R.id.editBrand)
@@ -39,6 +44,8 @@ class AddCarStep2Activity : AppCompatActivity() {
         editDescription = findViewById(R.id.editDescription)
         spinnerTransmission = findViewById(R.id.spinnerTransmission)
         btnSubmit = findViewById(R.id.btnSubmit)
+
+        fillFromDraft()
 
         setupTransmissionSpinner()
         setupValidation()
@@ -49,13 +56,26 @@ class AddCarStep2Activity : AppCompatActivity() {
         findViewById<View>(R.id.btnClose).setOnClickListener { closeFlow() }
 
         btnSubmit.setOnClickListener {
-            startActivity(AddCarPhotosActivity.createIntent(this))
+            startActivity(AddCarPhotosActivity.createIntent(this, draft))
         }
     }
 
     override fun onResume() {
         super.onResume()
         validate()
+    }
+
+    private fun fillFromDraft() {
+        editYear.setText(draft.year)
+        editBrand.setText(draft.brand)
+        editModel.setText(draft.model)
+        editMileage.setText(draft.mileage)
+        editDescription.setText(draft.description)
+        if (draft.transmission.isNotBlank()) {
+            val options = resources.getStringArray(R.array.add_car_transmission_options)
+            val position = options.indexOf(draft.transmission)
+            if (position >= 0) spinnerTransmission.setSelection(position)
+        }
     }
 
     private fun setupTransmissionSpinner() {
@@ -100,6 +120,15 @@ class AddCarStep2Activity : AppCompatActivity() {
 
     private fun validate() {
         if (!::btnSubmit.isInitialized) return
+        val transmission = spinnerTransmission.selectedItem?.toString().orEmpty()
+        draft = draft.copy(
+            year = editYear.text?.toString().orEmpty(),
+            brand = editBrand.text?.toString().orEmpty(),
+            model = editModel.text?.toString().orEmpty(),
+            mileage = editMileage.text?.toString().orEmpty(),
+            description = editDescription.text?.toString().orEmpty(),
+            transmission = transmission
+        )
         btnSubmit.isEnabled =
             editYear.text.isNotBlank() &&
                 editBrand.text.isNotBlank() &&
@@ -119,7 +148,11 @@ class AddCarStep2Activity : AppCompatActivity() {
     }
 
     companion object {
-        fun createIntent(context: Context): Intent =
-            Intent(context, AddCarStep2Activity::class.java)
+        const val EXTRA_DRAFT = "extra_draft"
+
+        fun createIntent(context: Context, draft: CarDraft): Intent =
+            Intent(context, AddCarPhotosActivity::class.java).apply {
+                putExtra(EXTRA_DRAFT, draft)
+            }
     }
 }

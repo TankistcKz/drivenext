@@ -33,7 +33,8 @@ data class Car(
     val title: String = "",
     val year: String = "",
     val address: String = "",
-    val description: String = ""
+    val description: String = "",
+    val searchKeywords: List<String> = emptyList()
 ) : Serializable {
 
     val displayTitle: String
@@ -70,7 +71,8 @@ data class Car(
                 title = docString(doc, "title", "displayName"),
                 year = docString(doc, "year", "modelYear"),
                 address = docString(doc, "address", "location", "locationAddress"),
-                description = docString(doc, "description", "about", "details")
+                description = docString(doc, "description", "about", "details"),
+                searchKeywords = asStringList(docValue(doc, "searchKeywords"))
             )
         }
 

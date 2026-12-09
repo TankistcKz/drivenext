@@ -22,7 +22,7 @@ class BecomeHostActivity : AppCompatActivity() {
         findViewById<View>(R.id.btnClose).setOnClickListener { finish() }
 
         findViewById<AppCompatButton>(R.id.btnStart).setOnClickListener {
-            startActivity(AddCarStep1Activity.createIntent(this))
+            startActivity(AddCarStep1Activity.createIntent(this, CarDraft()))
         }
     }
 
