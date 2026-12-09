@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    android:orientation="vertical">
+
+    <!-- Шапка -->
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:paddingStart="24dp"
+        android:paddingEnd="24dp">
+
+        <ImageButton
+            android:id="@+id/btnBack"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:layout_gravity="start|center_vertical"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/add_car_back"
+            android:src="@drawable/ic_chevron_left" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginStart="56dp"
+            android:layout_marginEnd="56dp"
+            android:ellipsize="end"
+            android:gravity="center"
+            android:maxLines="1"
+            android:text="@string/add_car_title"
+            android:textColor="#101828"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <ImageButton
+            android:id="@+id/btnClose"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:layout_gravity="end|center_vertical"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/add_car_close"
+            android:src="@drawable/ic_close" />
+    </FrameLayout>
+
+    <!-- Форма -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:clipToPadding="false"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="24dp"
+            android:paddingTop="32dp"
+            android:paddingEnd="24dp"
+            android:paddingBottom="16dp">
+
+            <TextView
+                style="@style/AddCar.Label"
+                android:text="@string/add_car_year_label" />
+
+            <EditText
+                android:id="@+id/editYear"
+                style="@style/AddCar.Input"
+                android:layout_marginTop="6dp"
+                android:hint="@string/add_car_year_hint"
+                android:imeOptions="actionNext"
+                android:inputType="number"
+                android:maxLength="4"
+                tools:ignore="Autofill" />
+
+            <TextView
+                style="@style/AddCar.Label"
+                android:layout_marginTop="16dp"
+                android:text="@string/add_car_brand_label" />
+
+            <EditText
+                android:id="@+id/editBrand"
+                style="@style/AddCar.Input"
+                android:layout_marginTop="6dp"
+                android:hint="@string/add_car_brand_hint"
+                android:imeOptions="actionNext"
+                android:inputType="textCapWords"
+                tools:ignore="Autofill" />
+
+            <TextView
+                style="@style/AddCar.Label"
+                android:layout_marginTop="16dp"
+                android:text="@string/add_car_model_label" />
+
+            <EditText
+                android:id="@+id/editModel"
+                style="@style/AddCar.Input"
+                android:layout_marginTop="6dp"
+                android:hint="@string/add_car_model_hint"
+                android:imeOptions="actionNext"
+                android:inputType="textCapWords"
+                tools:ignore="Autofill" />
+
+            <Spinner
+                android:id="@+id/spinnerTransmission"
+                style="@style/AddCar.Spinner"
+                android:layout_marginTop="20dp"
+                tools:ignore="SpeakableTextPresentCheck" />
+
+            <EditText
+                android:id="@+id/editMileage"
+                style="@style/AddCar.Input"
+                android:layout_marginTop="16dp"
+                android:hint="@string/add_car_mileage_hint"
+                android:imeOptions="actionNext"
+                android:inputType="number"
+                android:maxLength="7"
+                tools:ignore="Autofill" />
+
+            <TextView
+                style="@style/AddCar.Label"
+                android:layout_marginTop="20dp"
+                android:text="@string/add_car_description_label" />
+
+            <EditText
+                android:id="@+id/editDescription"
+                style="@style/AddCar.Input"
+                android:layout_height="164dp"
+                android:layout_marginTop="6dp"
+                android:gravity="top|start"
+                android:hint="@string/add_car_description_hint"
+                android:imeOptions="actionDone"
+                android:inputType="textCapSentences|textMultiLine"
+                android:singleLine="false"
+                tools:ignore="Autofill" />
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- Кнопка отправки -->
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnSubmit"
+        android:layout_width="342dp"
+        android:layout_height="50dp"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="32dp"
+        android:background="@drawable/bg_host_action_selector"
+        android:enabled="false"
+        android:minHeight="0dp"
+        android:minWidth="0dp"
+        android:padding="0dp"
+        android:text="@string/add_car_submit"
+        android:textAllCaps="false"
+        android:textColor="@color/white"
+        android:textSize="14sp" />
+</LinearLayout>

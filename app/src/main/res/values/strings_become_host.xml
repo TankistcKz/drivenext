@@ -1,0 +1,17 @@
+<resources>
+    <string name="become_host_title">Стать арендодателем</string>
+    <string name="become_host_back">Назад</string>
+    <string name="become_host_close">Закрыть</string>
+    <string name="become_host_intro">Узнайте, что включает в себя становление арендодателем в приложении. Присоединяйтесь к тысячам владельцев, зарабатывающих в приложении.</string>
+
+    <string name="become_host_how_title">Как это работает</string>
+    <string name="become_host_how_text">Размещение бесплатное, вы можете устанавливать свои цены, доступность и правила. Получение и возврат автомобиля просты, а оплата производится быстро после каждой поездки.</string>
+
+    <string name="become_host_insurance_title">Политика страхования</string>
+    <string name="become_host_insurance_text">Доступны различные уровни защиты автомобиля на случай непредвиденных ситуаций.</string>
+
+    <string name="become_host_support_title">Мы поддержим вас</string>
+    <string name="become_host_support_text">От проверки арендаторов до поддержки клиентов – вы всегда можете делиться своим автомобилем с уверенностью.</string>
+
+    <string name="become_host_start">Начать</string>
+</resources>

@@ -105,6 +105,38 @@
             android:name=".CarGalleryActivity"
             android:exported="false" />
 
+        <activity
+            android:name=".BecomeHostActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".AddCarStep1Activity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".AddCarStep2Activity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".AddCarPhotosActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".CarAddedSuccessActivity"
+            android:exported="false" />
+
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+
     </application>
 
 </manifest>

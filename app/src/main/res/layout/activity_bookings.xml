@@ -93,6 +93,23 @@
         </LinearLayout>
     </FrameLayout>
 
+    <!-- Переход к подключению своего автомобиля -->
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnBecomeHost"
+        android:layout_width="342dp"
+        android:layout_height="50dp"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="16dp"
+        android:background="@drawable/bg_host_action"
+        android:minHeight="0dp"
+        android:minWidth="0dp"
+        android:padding="0dp"
+        android:text="@string/bookings_become_host"
+        android:textAllCaps="false"
+        android:textColor="@color/white"
+        android:textSize="14sp" />
+
     <!-- Таббар -->
     <LinearLayout
         android:id="@+id/tabBar"

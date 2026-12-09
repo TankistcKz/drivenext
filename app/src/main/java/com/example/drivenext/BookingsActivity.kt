@@ -37,6 +37,9 @@ class BookingsActivity : AppCompatActivity() {
 
         findViewById<View>(R.id.btnBack).setOnClickListener { finish() }
         retryButton.setOnClickListener { loadBookings() }
+        findViewById<View>(R.id.btnBecomeHost).setOnClickListener {
+            startActivity(BecomeHostActivity.createIntent(this))
+        }
 
         bindTabs()
     }

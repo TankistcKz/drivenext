@@ -8,4 +8,5 @@
     <string name="bookings_home">Главная</string>
     <string name="bookings_bookmark">Закладки</string>
     <string name="bookings_settings">Настройки</string>
+    <string name="bookings_become_host">Стать арендодателем</string>
 </resources>

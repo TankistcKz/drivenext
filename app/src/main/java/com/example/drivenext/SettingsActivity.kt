@@ -29,6 +29,9 @@ class SettingsActivity : AppCompatActivity() {
         setupRow(R.id.rowTheme, R.drawable.ic_menu_theme, R.string.settings_theme)
         setupRow(R.id.rowNotifications, R.drawable.ic_menu_notifications, R.string.settings_notifications)
         setupRow(R.id.rowConnectCar, R.drawable.ic_menu_connect_car, R.string.settings_connect_car)
+        findViewById<View>(R.id.rowConnectCar).setOnClickListener {
+            startActivity(BecomeHostActivity.createIntent(this))
+        }
         setupRow(R.id.rowHelp, R.drawable.ic_menu_help, R.string.settings_help)
         setupRow(R.id.rowInvite, R.drawable.ic_menu_invite, R.string.settings_invite_friend)
 

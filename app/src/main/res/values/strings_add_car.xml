@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="add_car_title">Добавление автомобиля</string>
+    <string name="add_car_back">Назад</string>
+    <string name="add_car_close">Закрыть</string>
+
+    <string name="add_car_address_label">Адрес</string>
+    <string name="add_car_address_hint">Введите адрес</string>
+
+    <string name="add_car_year_label">Год выпуска</string>
+    <string name="add_car_year_hint">Введите год</string>
+    <string name="add_car_brand_label">Марка автомобиля</string>
+    <string name="add_car_brand_hint">Введите марку</string>
+    <string name="add_car_model_label">Модель</string>
+    <string name="add_car_model_hint">Введите модель</string>
+
+    <string name="add_car_transmission_hint">Тип трансмиссии</string>
+    <string-array name="add_car_transmission_options">
+        <item>@string/add_car_transmission_hint</item>
+        <item>Автоматическая</item>
+        <item>Механическая</item>
+        <item>Роботизированная</item>
+        <item>Вариатор</item>
+    </string-array>
+
+    <string name="add_car_mileage_hint">Пробег</string>
+
+    <string name="add_car_description_label">Описание автомобиля</string>
+    <string name="add_car_description_hint">Введите описание</string>
+
+    <string name="add_car_next">Далее</string>
+    <string name="add_car_submit">Отправить</string>
+
+    <string name="add_car_photos_title">Фотографии автомобиля</string>
+    <string name="add_car_photos_add">Добавить фото</string>
+    <string name="add_car_photos_source_title">Добавить фотографию</string>
+    <string name="add_car_photos_gallery">Галерея</string>
+    <string name="add_car_photos_camera">Камера</string>
+
+    <string name="car_added_title">Ваш автомобиль добавлен</string>
+    <string name="car_added_subtitle">Поздравляем! Ваш автомобиль одобрен</string>
+    <string name="car_added_home">На главную</string>
+</resources>
